@@ -2,7 +2,7 @@
  * @Author: HaoTian Qi
  * @Date: 2021-10-22 11:04:42
  * @Description: 
- * @LastEditTime: 2021-10-22 11:14:24
+ * @LastEditTime: 2021-10-22 11:16:43
  * @LastEditors: HaoTian Qi
 -->
 
@@ -20,8 +20,8 @@
 
 ![oss-create-settings-1](https://raw.githubusercontent.com/wiki/117503445/s3-database/images/oss-create-settings-1.png)
 
-![oss-create-settings-2](https://raw.githubusercontent.com/wiki/117503445/s3-database/images/oss-create-settings-2.png)!
+![oss-create-settings-2](https://raw.githubusercontent.com/wiki/117503445/s3-database/images/oss-create-settings-2.png)
 
 3. 获取到所需信息
 
-[oss-host](https://raw.githubusercontent.com/wiki/117503445/s3-database/images/oss-host.png)
+![oss-host](https://raw.githubusercontent.com/wiki/117503445/s3-database/images/oss-host.png)
