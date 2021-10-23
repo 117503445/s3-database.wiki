@@ -25,3 +25,7 @@
 3. 获取到所需信息
 
 ![oss-host](https://raw.githubusercontent.com/wiki/117503445/s3-database/images/oss-host.png)
+
+4. 设置跨域 把前端的host 加入到允许的列表中
+
+![oss-cors](https://raw.githubusercontent.com/wiki/117503445/s3-database/images/oss-cors.png)
